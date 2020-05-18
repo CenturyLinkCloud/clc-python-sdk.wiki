@@ -5,6 +5,7 @@
 # Procedures
 
 * Update code with a new version in [setup.py](https://github.com/CenturyLinkCloud/clc-python-sdk/blob/master/src/setup.py#L14)
+* (Optional) Tag the repo with version
 * Generate the package under the `src` folder
 ```
 root@WA1ITSH5BUILD01:~/src/clc-python-sdk/src# python setup.py --quiet --no-user-cfg sdist --dist-dir=.
